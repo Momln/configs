@@ -1,5 +1,7 @@
 #!/bin/bash
 
+TMUX=/opt/homebrew/bin/tmux
+
 # Start or attach to tmux session
 tmux new-session -A -s main -d
 
